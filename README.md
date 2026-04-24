@@ -52,6 +52,12 @@ The application will be accessible at http://localhost:3000.
 
 3.Run the Spring Boot application via your IDE or Maven/Gradle wrapper.
 
+## Future Enhancements
+
+1.Payment Gateway Integration: Planning to implement secure and seamless online payment processing (e.g., Stripe, Razorpay) to enable end-to-end real-time checkout capabilities.
+
+2.Admin Dashboard: A dedicated portal for managing inventory, tracking orders, and viewing user analytics.
+
 ## Developer
 
 Kashif Javed
